@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support · Motorwise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><img src="icon.png" alt=""><a href="./">Motorwise</a></header>
+  <h1>Support</h1>
+  <p>Contact: <!-- contact --><span class="muted">the support email address is coming soon</span><!-- /contact -->. If something doesn't connect or a reading looks wrong, attach the connection log (see below).</p>
+
+  <h2>What you need</h2>
+  <ul>
+    <li>An iPhone with iOS 18 or later.</li>
+    <li>An ELM327-compatible OBD-II adapter, Bluetooth LE (Bluetooth 4.0 or later) or Wi-Fi. Tested with a Vgate iCar Pro. Classic Bluetooth adapters (the cheapest ones, often sold for Android) can't connect to an iPhone.</li>
+    <li>A car with an OBD-II port that uses CAN (see below).</li>
+  </ul>
+
+  <h2>Which cars work</h2>
+  <ul>
+    <li><strong>Engine and emissions (every make):</strong> cars that use CAN for OBD-II, which is most cars made since about 2008. Older protocols (J1850, ISO 9141-2, KWP2000) aren't supported; the app says so when it connects.</li>
+    <li><strong>Every module's fault memory (BMW and MINI):</strong> F and G series, from about 2012 on. Older BMWs and MINIs (E-series and older MINIs) use an older protocol; their engine codes still work.</li>
+  </ul>
+
+  <h2>Connecting</h2>
+  <ol>
+    <li>Plug the adapter into the OBD-II port, usually under the dashboard on the driver's side.</li>
+    <li>Turn the ignition on. The engine doesn't have to run.</li>
+    <li>In Motorwise, open Connection › Choose adapter. Pick your Bluetooth adapter from the list, or enter a Wi-Fi adapter's address (usually 192.168.0.10, port 35000) after joining its Wi-Fi network.</li>
+  </ol>
+  <p>The app remembers the adapter and connects by itself next time.</p>
+
+  <h2>What the messages mean</h2>
+  <dl>
+    <dt>Turn the ignition on</dt>
+    <dd>The adapter answers but the car doesn't. Most cars answer only with the ignition on.</dd>
+    <dt>Adapter not found</dt>
+    <dd>Check it's plugged in and its light is on. Some adapters sleep after a while: unplug it for a few seconds.</dd>
+    <dt>The adapter isn't responding</dt>
+    <dd>Unplug it for a few seconds, then plug it back in.</dd>
+    <dt>Can't use this adapter</dt>
+    <dd>Its Bluetooth layout isn't one the app knows. Please send the connection log so it can be added.</dd>
+    <dt>This car uses …</dt>
+    <dd>The car speaks an older protocol than CAN, which the app doesn't support.</dd>
+    <dt>Allow Bluetooth</dt>
+    <dd>Turn on Bluetooth for Motorwise in Settings › Apps › Motorwise.</dd>
+  </dl>
+
+  <h2>Clearing codes</h2>
+  <p>Clearing turns off the check-engine light and resets the emission readiness monitors, which then need some driving to complete again. A car may fail an inspection until they have. If a fault is still there, its code comes back. Clear only what you understand.</p>
+
+  <h2>Sending the connection log</h2>
+  <p>Connection › About &amp; support › Share connection log, then choose Mail. The log holds the latest messages between the app and the adapter, including your car's VIN. It's used only to answer you.</p>
+
+  <h2>Your data</h2>
+  <p>Everything stays on your iPhone. See the <a href="privacy.html">privacy policy</a>. To move your cars and drives to a new phone, use Connection › Export Backup…, then Import Backup… on the new phone.</p>
+
+  <footer><a href="./">Motorwise</a> · <a href="privacy.html">Privacy policy</a> · Motorwise isn't affiliated with or endorsed by BMW, MINI or any other carmaker.</footer>
+</body>
+</html>
